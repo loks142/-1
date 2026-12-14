@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["  S", " T ", "T  "], "key": {"S": {"tag": "minecraft:stone_tool_materials"}, "T": {"item": "minecraft:stick"}}, "result": {"id": "minecraft:stone_spear", "count": 1}}

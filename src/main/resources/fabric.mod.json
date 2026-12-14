@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "spear_backport",
+  "version": "1.0.0",
+  "name": "Spear Backport",
+  "description": "Adds spears (from 1.21.11) to 1.21.4",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.spearbackport.SpearBackport"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

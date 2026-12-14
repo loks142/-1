@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "equipment", "pattern": ["  S", " T ", "T  "], "key": {"S": {"tag": "minecraft:planks"}, "T": {"item": "minecraft:stick"}}, "result": {"id": "minecraft:wooden_spear", "count": 1}}
